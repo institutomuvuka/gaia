@@ -31,3 +31,7 @@ npm-debug.log*
 # Logs e dumps
 *.log
 *.dump
+
+# Transcrições e prompts de troca de chat ficam só no Drive (IDs de Drive e de sessão). Ver pesquisa/biblioteca_cientifica.md, seção 7.2
+**/transcricao_*.md
+**/prompt_proximo_*.md
